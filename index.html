@@ -214,6 +214,75 @@ footer {
   <p>© 2026 Saforex SFX Project</p>
   <p>Mine Today. Trade Tomorrow.</p>
 </footer>
-sb_publishable_KWjsRLOsASssG05h8WlCXQ_U0CHx41j
+  
+<!-- SAFOREX SFX AUTHENTICATION -->
+<script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2"></script>
+
+<div id="sfx-auth" style="max-width:400px;margin:30px auto;padding:20px;background:#111;color:white;border-radius:12px;text-align:center;">
+  <h2>Saforex SFX</h2>
+  <p>Mine Today. Trade Tomorrow.</p>
+
+  <input id="sfx-email" type="email" placeholder="Email Address"
+    style="width:100%;padding:12px;margin:8px 0;box-sizing:border-box;">
+
+  <input id="sfx-password" type="password" placeholder="Password"
+    style="width:100%;padding:12px;margin:8px 0;box-sizing:border-box;">
+
+  <button onclick="sfxSignup()" style="width:100%;padding:12px;margin:5px 0;">
+    Create Account
+  </button>
+
+  <button onclick="sfxLogin()" style="width:100%;padding:12px;margin:5px 0;">
+    Login
+  </button>
+
+  <button onclick="sfxLogout()" style="width:100%;padding:12px;margin:5px 0;">
+    Logout
+  </button>
+
+  <p id="sfx-message"></p>
+</div>
+
+<script>
+const SFX_URL = "https://jyoykqjycqptitzfvqmd.supabase.co";
+
+const SFX_KEY = "sb_publishable_KWjsRLOsASssG05h8WlCXQ_U0CHx41j";
+
+const sfx = window.supabase.createClient(SFX_URL, SFX_KEY);
+
+async function sfxSignup() {
+  const email = document.getElementById("sfx-email").value.trim();
+  const password = document.getElementById("sfx-password").value;
+
+  const { error } = await sfx.auth.signUp({
+    email,
+    password
+  });
+
+  document.getElementById("sfx-message").textContent =
+    error ? error.message : "Registration successful! Check your email.";
+}
+
+async function sfxLogin() {
+  const email = document.getElementById("sfx-email").value.trim();
+  const password = document.getElementById("sfx-password").value;
+
+  const { error } = await sfx.auth.signInWithPassword({
+    email,
+    password
+  });
+
+  document.getElementById("sfx-message").textContent =
+    error ? error.message : "Login successful!";
+}
+
+async function sfxLogout() {
+  const { error } = await sfx.auth.signOut();
+
+  document.getElementById("sfx-message").textContent =
+    error ? error.message : "Logged out successfully!";
+}
+</script>
+
 </body>
 </html>
