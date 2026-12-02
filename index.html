@@ -256,6 +256,20 @@ async function sfxLogout() {
   document.getElementById("sfx-message").textContent =
     error ? error.message : "Logged out successfully!";
 }
+  
+async function sfxGoogleLogin() {
+  const { error } = await sfx.auth.signInWithOAuth({
+    provider: "google",
+    options: {
+      redirectTo: window.location.origin
+    }
+  });
+
+  if (error) {
+    document.getElementById("sfx-message").textContent = error.message;
+  }
+}
+
 </script>
 
 <footer>
