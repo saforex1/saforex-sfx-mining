@@ -227,7 +227,13 @@ const SFX_URL = "https://jyoykqjycqptitzfvqmd.supabase.co";
 const SFX_KEY = "sb_publishable_KWjsRLOsASssG05h8WlCXQ_U0CHx41j";
 
 const sfx = window.supabase.createClient(SFX_URL, SFX_KEY);
+sfx.auth.onAuthStateChange((event, session) => {
+  const message = document.getElementById("sfx-message");
 
+  if (session && session.user) {
+    message.textContent = "Signed in: " + session.user.email;
+  }
+});
 async function sfxSignup() {
   const email = document.getElementById("sfx-email").value.trim();
   const password = document.getElementById("sfx-password").value;
