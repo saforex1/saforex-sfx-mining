@@ -235,7 +235,7 @@ sfx.auth.onAuthStateChange((event, session) => {
   }
 });
 async function sfxSignup() {
-  const email = document.getElementById("sfx-email").value.trim();
+  const email = document.getElementById("sfx-email").value;
   const password = document.getElementById("sfx-password").value;
 
   const { error } = await sfx.auth.signUp({
@@ -244,11 +244,11 @@ async function sfxSignup() {
   });
 
   document.getElementById("sfx-message").textContent =
-    error ? error.message : "Registration successful! Check your email.";
+    error ? error.message : "Registration successful!";
 }
 
 async function sfxLogin() {
-  const email = document.getElementById("sfx-email").value.trim();
+  const email = document.getElementById("sfx-email").value;
   const password = document.getElementById("sfx-password").value;
 
   const { error } = await sfx.auth.signInWithPassword({
