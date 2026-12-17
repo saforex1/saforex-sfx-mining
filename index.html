@@ -270,18 +270,31 @@ async function sfxSignup() {
     error ? error.message : "Registration successful!";
 }
 
-async function sfxLogin() {
-  const email = document.getElementById("sfx-email").value;
-  const password = document.getElementById("sfx-password").value;
 
-  const { error } = await sfx.auth.signInWithPassword({
+async function sfxLogin() {
+  const email = document.getElementById("sfx-email").value.trim();
+  const password = document.getElementById("sfx-password").value;
+  const message = document.getElementById("sfx-message");
+
+  const { data, error } = await sfx.auth.signInWithPassword({
     email,
     password
   });
 
-  document.getElementById("sfx-message").textContent =
-    error ? error.message : "Login successful!";
+  if (error) {
+    message.textContent = error.message;
+    return;
+  }
+
+  if (data.session && data.user) {
+    document.getElementById("sfx-auth").style.display = "none";
+    document.getElementById("sfx-dashboard").style.display = "block";
+    document.getElementById("sfx-user-email").textContent = data.user.email;
+  } else {
+    message.textContent = "Please confirm your email first.";
+  }
 }
+
 
 async function sfxLogout() {
   const { error } = await sfx.auth.signOut();
