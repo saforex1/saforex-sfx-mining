@@ -146,6 +146,29 @@ footer {
     font-size: 13px;
   }
 }
+/* SAFOREX SFX APP VIEW */
+body.logged-in header,
+body.logged-in .hero,
+body.logged-in .stats,
+body.logged-in footer,
+body.logged-in section,
+body.logged-in #sfx-auth {
+  display: none !important;
+}
+
+body.logged-in #sfx-dashboard {
+  display: flex !important;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  min-height: 100vh;
+  width: 100%;
+  max-width: none !important;
+  margin: 0 !important;
+  border-radius: 0 !important;
+  padding: 25px;
+}
+
 </style>
 </head>
 
@@ -246,12 +269,14 @@ sfx.auth.onAuthStateChange((event, session) => {
   const dashboard = document.getElementById("sfx-dashboard");
 
   if (session && session.user) {
+    document.body.classList.add("logged-in");
     auth.style.display = "none";
     dashboard.style.display = "block";
 
     document.getElementById("sfx-user-email").textContent =
       session.user.email || "";
   } else {
+    document.body.classList.remove("logged-in");
     auth.style.display = "block";
     dashboard.style.display = "none";
   }
