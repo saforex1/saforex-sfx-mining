@@ -240,21 +240,36 @@ body.logged-in #sfx-dashboard {
 
   <p id="sfx-message"></p>
 </div>
-<div id="sfx-dashboard" style="display:none; max-width:600px; margin:30px auto; padding:20px; background:#101a24; color:white; border:1px solid #00e676; border-radius:15px; text-align:center;">
+<div id="sfx-dashboard" style="display:none; width:100%; max-width:600px; margin:auto; padding:20px;">
 
-<h2>SAFOREX SFX DASHBOARD</h2>
-<p>Welcome, <span id="sfx-user-email"></span></p>
+  <header style="display:flex; justify-content:space-between; align-items:center; margin-bottom:30px;">
+    <h2 style="color:#00e676;">SAFOREX <span style="color:white;">SFX</span></h2>
+    <div style="background:#1b2935; padding:12px; border-radius:50%; color:#00e676;">S</div>
+  </header>
 
-<h3>SFX Balance</h3>
-<h1 id="sfx-balance">0 SFX</h1>
+  <p style="color:#b0bec5;">Welcome back,</p>
+  <h3 id="sfx-user-email" style="font-size:15px; margin-bottom:25px;"></h3>
 
-<h3>Mining Status</h3>
-<p id="sfx-mining-status">Not Started</p>
+  <div style="background:linear-gradient(135deg,#063b2a,#101827); padding:25px; border-radius:18px; border:1px solid #00e676; margin-bottom:20px;">
+    <p style="color:#b0bec5;">TOTAL SFX BALANCE</p>
+    <h1 id="sfx-balance" style="font-size:38px; color:#00e676;">0 SFX</h1>
+    <p style="color:#b0bec5;">Your mining rewards</p>
+  </div>
 
-<button>Start Mining</button>
+  <div style="background:#101d29; padding:22px; border-radius:18px; margin-bottom:20px;">
+    <h3>⛏️ Mining Center</h3>
+    <p style="color:#b0bec5;">Mining Status</p>
+    <h2 id="sfx-mining-status" style="color:#00e676;">Not Started</h2>
+    <button disabled style="width:100%; padding:15px; background:#00e676; color:#06120d; border:0; border-radius:10px; font-weight:bold; margin-top:15px;">
+      START MINING
+    </button>
+    <p style="color:#b0bec5; font-size:12px;">Mining activation will be connected next.</p>
+  </div>
 
-<h3>Mining History</h3>
-<p>No mining history yet.</p>
+  <div style="background:#101d29; padding:22px; border-radius:18px;">
+    <h3>📊 Mining History</h3>
+    <p style="color:#b0bec5;">No mining history yet.</p>
+  </div>
 
 </div>
 <script>
