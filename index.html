@@ -258,44 +258,91 @@ body.logged-in #sfx-dashboard {
 </div>
 <div id="sfx-dashboard" style="display:none; width:100%; max-width:600px; margin:auto; padding:20px;">
 
-  <header style="display:flex; justify-content:space-between; align-items:center; margin-bottom:30px;">
-    <h2 style="color:#00e676;">SAFOREX <span style="color:white;">SFX</span></h2>
-    <div style="background:#1b2935; padding:12px; border-radius:50%; color:#00e676;">S</div>
-  <button onclick="sfxLogout()" style="background:#ff4757;color:white;border:none;padding:10px 18px;border-radius:8px;font-weight:bold;">
-  Logout
-</button>
+  
+
+  <!-- HEADER -->
+  <header style="display:flex; justify-content:space-between; align-items:center; padding:15px 0; border-bottom:1px solid #243746;">
+    <h2 style="color:#00e676; margin:0;">SAFOREX <span style="color:white;">SFX</span></h2>
+    <button onclick="sfxLogout()" style="background:#ff4055; color:white; border:0; padding:12px 18px; border-radius:12px; font-weight:bold;">Logout</button>
   </header>
 
-  <p style="color:#b0bec5;">Welcome back,</p>
-  <h3 id="sfx-user-email" style="font-size:15px; margin-bottom:25px;"></h3>
+  <!-- WELCOME -->
+  <section style="margin:30px 0 22px;">
+    <p style="color:#aab8c2; margin-bottom:5px;">Welcome back,</p>
+    <h3 id="sfx-user-email" style="font-size:15px; overflow-wrap:anywhere; margin-top:5px;"></h3>
+    <p style="color:#00e676; font-size:12px; letter-spacing:2px;">YOUR SFX NETWORK ACCOUNT</p>
+  </section>
 
-  <div style="background:linear-gradient(135deg,#063b2a,#101827); padding:25px; border-radius:18px; border:1px solid #00e676; margin-bottom:20px;">
-    <p style="color:#b0bec5;">TOTAL SFX BALANCE</p>
-    <h1 id="sfx-balance" style="font-size:38px; color:#00e676;">0 SFX</h1>
+  <!-- BALANCE -->
+  <section style="background:linear-gradient(135deg,#063d30,#101d29); border:1px solid #00e676; border-radius:22px; padding:25px; margin-bottom:22px;">
+    <p style="color:#b0bec5; margin:0;">TOTAL SFX BALANCE</p>
+    <h1 id="sfx-balance" style="font-size:48px; color:#00e676; margin:10px 0;">0 SFX</h1>
     <p style="color:#b0bec5;">Your mining rewards</p>
+  </section>
+
+  <!-- STATISTICS -->
+  <div style="display:grid; grid-template-columns:1fr 1fr; gap:12px; margin-bottom:22px;">
+    <div style="background:#101d29; padding:18px; border-radius:16px;">
+      <p style="color:#aab8c2; font-size:13px;">Total Mined</p>
+      <h2 style="color:#00e676;">0 SFX</h2>
+    </div>
+    <div style="background:#101d29; padding:18px; border-radius:16px;">
+      <p style="color:#aab8c2; font-size:13px;">Referrals</p>
+      <h2 style="color:#00e676;">0</h2>
+    </div>
   </div>
 
-  <div style="background:#101d29; padding:22px; border-radius:18px; margin-bottom:20px;">
-    <h3>⛏️ Mining Center</h3>
-    <p style="color:#b0bec5;">Mining Status</p>
-    <h2 id="sfx-mining-status" style="color:#00e676;">Not Started</h2>
-    <button disabled style="width:100%; padding:15px; background:#00e676; color:#06120d; border:0; border-radius:10px; font-weight:bold; margin-top:15px;">
-      START MINING
-    </button>
-    <p style="color:#b0bec5; font-size:12px;">Mining activation will be connected next.</p>
-  </div>
+  <!-- MINING CENTER -->
+  <section id="sfx-mining-status" style="background:#101d29; padding:23px; border-radius:22px; margin-bottom:22px;">
+    <h2>⛏️ Mining Center</h2>
+    <p style="color:#aab8c2;">Mining Status</p>
+    <h2 style="color:#00e676;">Not Started</h2>
+    <button disabled style="width:100%; padding:18px; background:#00e676; border:0; border-radius:15px; font-weight:bold; font-size:16px; margin-top:15px;">START MINING</button>
+    <p style="color:#aab8c2; font-size:12px;">Mining activation will be connected next.</p>
+  </section>
 
-  <div style="background:#101d29; padding:22px; border-radius:18px;">
-    <h3>📊 Mining History</h3>
-    <p style="color:#b0bec5;">No mining history yet.</p>
-  </div>
-<nav style="display:flex;justify-content:center;gap:12px;flex-wrap:wrap;padding:18px;margin-bottom:20px;background:#101d29;border-radius:12px;">
-  <a href="#sfx-dashboard" style="color:#00e676;text-decoration:none;font-weight:bold;">Home</a>
-  <a href="#sfx-balance" style="color:white;text-decoration:none;font-weight:bold;">Balance</a>
-  <a href="#sfx-mining-status" style="color:white;text-decoration:none;font-weight:bold;">Mining</a>
-</nav>
+  <!-- NETWORK OVERVIEW -->
+  <section style="background:#101d29; padding:22px; border-radius:20px; margin-bottom:22px;">
+    <h3>🌐 SFX Network</h3>
+    <div style="display:flex; justify-content:space-between; padding:12px 0;">
+      <span style="color:#aab8c2;">Network Status</span>
+      <span style="color:#00e676;">Coming Soon</span>
+    </div>
+    <div style="display:flex; justify-content:space-between; padding:12px 0;">
+      <span style="color:#aab8c2;">Mining Duration</span>
+      <span>24 Hours</span>
+    </div>
+    <div style="display:flex; justify-content:space-between; padding:12px 0;">
+      <span style="color:#aab8c2;">Token</span>
+      <span>SFX</span>
+    </div>
+  </section>
+
+  <!-- REFERRAL -->
+  <section style="background:#101d29; padding:22px; border-radius:20px; margin-bottom:22px;">
+    <h3>👥 Referral Program</h3>
+    <p style="color:#aab8c2;">Invite friends and grow together with SFX.</p>
+    <div style="background:#172a38; padding:15px; border-radius:12px; text-align:center;">
+      <h2 style="color:#00e676;">Invite & Earn</h2>
+      <p style="color:#aab8c2; font-size:13px;">Referral rewards coming soon.</p>
+    </div>
+  </section>
+
+  <!-- HISTORY -->
+  <section style="background:#101d29; padding:22px; border-radius:20px; margin-bottom:25px;">
+    <h3>📊 Recent Activity</h3>
+    <p style="color:#aab8c2;">No transactions yet.</p>
+  </section>
+
+  <!-- NAVIGATION -->
+  <nav style="display:flex; justify-content:space-around; background:#101d29; padding:20px 8px; border-radius:18px; margin-bottom:25px;">
+    <a href="#sfx-dashboard" style="color:#00e676; text-decoration:none; font-weight:bold;">Home</a>
+    <a href="#sfx-balance" style="color:white; text-decoration:none;">Balance</a>
+    <a href="#sfx-mining-status" style="color:white; text-decoration:none;">Mining</a>
+  </nav>
+
 </div>
-<script>
+
 const SFX_URL = "https://jyoykqjycqptitzfvqmd.supabase.co";
 
 const SFX_KEY = "sb_publishable_KWjsRLOsASssG05h8WlCXQ_U0CHx41j";
