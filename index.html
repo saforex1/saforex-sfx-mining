@@ -327,17 +327,72 @@ body.logged-in #sfx-dashboard {
   </section>
 
   <!-- HISTORY -->
-  <section style="background:#101d29; padding:22px; border-radius:20px; margin-bottom:25px;">
+  <section id="sfx-referral" style="background:#101d29;
     <h3>📊 Recent Activity</h3>
     <p style="color:#aab8c2;">No transactions yet.</p>
   </section>
 
-  <!-- NAVIGATION -->
-  <nav style="display:flex; justify-content:space-around; background:#101d29; padding:20px 8px; border-radius:18px; margin-bottom:25px;">
-    <a href="#sfx-dashboard" style="color:#00e676; text-decoration:none; font-weight:bold;">Home</a>
-    <a href="#sfx-balance" style="color:white; text-decoration:none;">Balance</a>
-    <a href="#sfx-mining-status" style="color:white; text-decoration:none;">Mining</a>
-  </nav>
+  
+<!-- SFX BOTTOM NAVIGATION -->
+<nav style="
+position:fixed;
+bottom:0;
+left:0;
+width:100%;
+height:78px;
+background:#06121d;
+border-top:1px solid #00e676;
+display:flex;
+justify-content:space-around;
+align-items:center;
+z-index:9999;
+padding:5px 4px 8px;
+box-shadow:0 -5px 25px rgba(0,230,118,0.15);
+">
+
+<a href="#sfx-dashboard" style="color:#00e676;text-decoration:none;text-align:center;font-size:12px;">
+<div style="font-size:23px;">⌂</div>
+Home
+</a>
+
+<a href="#sfx-balance" style="color:white;text-decoration:none;text-align:center;font-size:12px;">
+<div style="font-size:23px;">▣</div>
+Wallet
+</a>
+
+<a href="#sfx-mining-status" style="
+width:68px;
+height:68px;
+border-radius:50%;
+background:linear-gradient(135deg,#00e676,#00aaff);
+color:#00130b;
+display:flex;
+flex-direction:column;
+align-items:center;
+justify-content:center;
+text-decoration:none;
+font-weight:bold;
+font-size:12px;
+border:3px solid #ffffff;
+box-shadow:0 0 15px #00e676,0 0 30px rgba(0,230,118,.5);
+transform:translateY(-20px);
+">
+<span style="font-size:27px;">⛏</span>
+Mining
+</a>
+
+<a href="#sfx-referral" style="color:white;text-decoration:none;text-align:center;font-size:12px;">
+<div style="font-size:23px;">♧</div>
+Referral
+</a>
+
+<a href="#sfx-dashboard" style="color:white;text-decoration:none;text-align:center;font-size:12px;">
+<div style="font-size:23px;">♙</div>
+Profile
+</a>
+
+</nav>
+
 
 </div>
 <script>
