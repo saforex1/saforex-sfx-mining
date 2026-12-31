@@ -331,7 +331,35 @@ body.logged-in #sfx-dashboard {
     <h3>📊 Recent Activity</h3>
     <p style="color:#aab8c2;">No transactions yet.</p>
   </section>
+<!-- PROFILE SECTION -->
+<section id="sfx-profile" style="
+background:#101d29;
+padding:25px;
+border-radius:20px;
+margin:25px 22px 110px;
+text-align:center;
+">
+  <h2 style="color:#00e676;">👤 My Profile</h2>
 
+  <p style="color:#aab8c2;">Account Information</p>
+
+  <p id="sfx-profile-email" style="color:white;">
+    Your Email
+  </p>
+
+  <button onclick="sfxLogout()" style="
+  width:100%;
+  padding:16px;
+  background:#ff4057;
+  color:white;
+  border:none;
+  border-radius:12px;
+  font-weight:bold;
+  font-size:16px;
+  ">
+    Logout
+  </button>
+</section>
   
 <!-- SFX BOTTOM NAVIGATION -->
 <nav style="
@@ -386,7 +414,7 @@ Mining
 Referral
 </a>
 
-<a href="#sfx-dashboard" style="color:white;text-decoration:none;text-align:center;font-size:12px;">
+<a href="#sfx-profile" style="color:white;text-decoration:none;text-align:center;font-size:12px;">
 <div style="font-size:23px;">♙</div>
 Profile
 </a>
