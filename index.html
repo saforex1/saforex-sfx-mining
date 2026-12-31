@@ -331,35 +331,97 @@ body.logged-in #sfx-dashboard {
     <h3>📊 Recent Activity</h3>
     <p style="color:#aab8c2;">No transactions yet.</p>
   </section>
+
 <!-- PROFILE SECTION -->
 <section id="sfx-profile" style="
 background:#101d29;
-padding:25px;
+padding:22px;
 border-radius:20px;
-margin:25px 22px 110px;
-text-align:center;
+margin:25px 15px 110px;
+color:white;
 ">
-  <h2 style="color:#00e676;">👤 My Profile</h2>
 
-  <p style="color:#aab8c2;">Account Information</p>
+<h2 style="color:#00e676;">👤 My Profile</h2>
+<p style="color:#aab8c2;">Manage your SFX account</p>
 
-  <p id="sfx-profile-email" style="color:white;">
-    Your Email
-  </p>
+<!-- INVITATION CODE -->
+<div style="
+background:#172a38;
+padding:18px;
+border-radius:15px;
+margin:18px 0;
+">
+<p style="color:#aab8c2;">Invitation Code</p>
+<h2 style="color:#00e676;">Coming Soon</h2>
+</div>
 
-  <button onclick="sfxLogout()" style="
-  width:100%;
-  padding:16px;
-  background:#ff4057;
-  color:white;
-  border:none;
-  border-radius:12px;
-  font-weight:bold;
-  font-size:16px;
-  ">
-    Logout
-  </button>
+<!-- REFERRAL LINK -->
+<div style="
+background:#172a38;
+padding:18px;
+border-radius:15px;
+margin:18px 0;
+">
+<p style="color:#aab8c2;">Referral Link</p>
+<h3>Coming Soon</h3>
+</div>
+
+<!-- SETTINGS -->
+<div style="
+background:#172a38;
+padding:20px;
+border-radius:15px;
+margin:18px 0;
+">
+<h3>⚙️ Settings</h3>
+<p style="color:#aab8c2;">
+Manage your account settings and preferences.
+</p>
+</div>
+
+<!-- ACCOUNT VERIFICATION -->
+<div style="
+background:#172a38;
+padding:20px;
+border-radius:15px;
+margin:18px 0;
+">
+<h3>🛡️ Account Verification</h3>
+<p style="color:#aab8c2;">
+Email address and phone verification.
+</p>
+</div>
+
+<!-- SECURITY -->
+<div style="
+background:#172a38;
+padding:20px;
+border-radius:15px;
+margin:18px 0;
+">
+<h3>🔐 Security</h3>
+<p style="color:#aab8c2;">
+Manage your account security.
+</p>
+</div>
+
+<!-- SIGN OUT -->
+<button onclick="sfxLogout()" style="
+width:100%;
+padding:17px;
+background:#ff4057;
+color:white;
+border:none;
+border-radius:12px;
+font-size:17px;
+font-weight:bold;
+margin-top:20px;
+">
+Sign Out
+</button>
+
 </section>
+
   
 <!-- SFX BOTTOM NAVIGATION -->
 <nav style="
